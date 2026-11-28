@@ -9,7 +9,7 @@
   https://github.com/eunchae0304-beep/toddler-guard-mat
 - **시연 영상:** (영상 첨부)
 - **Tinkercad 시뮬레이션:** (링크 첨부)
-- **발표 자료:** (PPT 첨부)
+- **발표 자료:** https://www.miricanvas.com/v2/ko/design2/v/637f306e-fc0a-49fe-901c-ec3d815b759e
 
 ---
 
